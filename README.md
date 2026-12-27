@@ -2,7 +2,7 @@
 
 A clean, responsive personal portfolio website designed to showcase my work, technical skills, and experience.
 
-🔗 **Live Demo:** [View Portfolio]([https://github.io](https://github.com/radhika-katkar-1213/simple-portfolio.html)
+🔗 **Live Demo:** [View Portfolio](https://github.io](https://github.com/radhika-katkar-1213/simple-portfolio.html](https://github.com/radhika-katkar-1213/simple-portfolio/blob/main/myportfolio.html))
 
 ## ✨ Features
 - **Responsive Design:** Adapts smoothly to desktop, tablet, and mobile screens.
