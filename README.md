@@ -1,2 +1,22 @@
-# simple-portfolio
-• Clean &amp; Professional: A clean, responsive personal portfolio website built to showcase my projects, skills, and contact details. • Tech-Focused: A lightweight, mobile-friendly developer portfolio built with HTML, CSS, and JavaScript. • Minimalist: A simple, fast-loading personal portfolio template with smooth scrolling and project highlights.
+# Simple Portfolio
+
+A clean, responsive personal portfolio website designed to showcase my work, technical skills, and experience.
+
+🔗 **Live Demo:** [View Portfolio](https://github.io)
+
+## ✨ Features
+- **Responsive Design:** Adapts smoothly to desktop, tablet, and mobile screens.
+- **Project Showcase:** Highlights key projects with descriptions, tech stacks, and links.
+- **About & Skills:** Clean overview of my background and technical tools.
+- **Contact Section:** Easy ways to connect via email or social profiles.
+
+## 🛠️ Built With
+- HTML5
+- CSS3
+- JavaScript
+
+## 🚀 Getting Started
+To run this project locally:
+1. Clone the repository:
+   ```bash
+   git clone https://github.com
